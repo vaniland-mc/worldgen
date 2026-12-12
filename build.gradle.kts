@@ -2,7 +2,7 @@ import io.gitlab.arturbosch.detekt.Detekt
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
-    kotlin("jvm") version "1.8.21"
+    kotlin("jvm") version "1.9.25"
 
     id("org.jetbrains.kotlinx.kover") version "0.7.1"
     id("io.gitlab.arturbosch.detekt") version "1.23.0"
